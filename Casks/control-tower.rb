@@ -1,6 +1,6 @@
 cask "control-tower" do
-  version "1.2.7"
-  sha256 "123fce3a944ef917704575a5302eb59fa0ef5828cbd7f4c111b3602cc7e00c0c"
+  version "1.2.8"
+  sha256 "06f2deddc9d2a8ff2a70275ac70164073e277763fa41b78c0f789b164cd306de"
 
   url "https://github.com/krishcdbry/ControlTower/releases/download/v#{version}/ControlTower-#{version}.zip"
   name "Control Tower"
