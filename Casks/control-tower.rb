@@ -12,7 +12,8 @@ cask "control-tower" do
   depends_on macos: :sonoma
 
   app "ControlTower.app"
-  binary "ct"
+  # The app's own copy, so Sparkle updates the CLI along with the app.
+  binary "#{appdir}/ControlTower.app/Contents/Helpers/ct"
 
   zap trash: [
     "~/Library/Application Support/ControlTower",
