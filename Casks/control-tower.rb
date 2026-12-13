@@ -7,6 +7,7 @@ cask "control-tower" do
   desc "Menu bar app for monitoring AI coding assistant usage"
   homepage "https://github.com/krishcdbry/ControlTower"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
